@@ -29,6 +29,7 @@ import (
 	_ "github.com/grafana/alloy/internal/component/discovery/openstack"                      // Import discovery.openstack
 	_ "github.com/grafana/alloy/internal/component/discovery/ovhcloud"                       // Import discovery.ovhcloud
 	_ "github.com/grafana/alloy/internal/component/discovery/process"                        // Import discovery.process
+	_ "github.com/grafana/alloy/internal/component/discovery/proxmox"                        // Import discovery.proxmox
 	_ "github.com/grafana/alloy/internal/component/discovery/puppetdb"                       // Import discovery.puppetdb
 	_ "github.com/grafana/alloy/internal/component/discovery/relabel"                        // Import discovery.relabel
 	_ "github.com/grafana/alloy/internal/component/discovery/scaleway"                       // Import discovery.scaleway

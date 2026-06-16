@@ -75,6 +75,7 @@ The following components, grouped by namespace, _export_ Targets.
 - [discovery.openstack](../components/discovery/discovery.openstack)
 - [discovery.ovhcloud](../components/discovery/discovery.ovhcloud)
 - [discovery.process](../components/discovery/discovery.process)
+- [discovery.proxmox](../components/discovery/discovery.proxmox)
 - [discovery.puppetdb](../components/discovery/discovery.puppetdb)
 - [discovery.relabel](../components/discovery/discovery.relabel)
 - [discovery.scaleway](../components/discovery/discovery.scaleway)
